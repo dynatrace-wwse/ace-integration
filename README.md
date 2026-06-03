@@ -1,5 +1,9 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It was used exclusively for R&D purposes to explore integration patterns between the ACE framework and the Dynatrace Enablement Framework. It is not part of the active lab catalogue, not synchronized by the framework sync tooling, and should not be used for hands-on trainings or production enablements.
+
 <!-- markdownlint-disable-next-line -->
-# <img src="https://cdn.bfldr.com/B686QPH3/at/w5hnjzb32k5wcrcxnwcx4ckg/Dynatrace_signet_RGB_HTML.svg?auto=webp&format=pngg" alt="DT logo" width="30"> ACE Integration sample
+# <img src="https://cdn.bfldr.com/B686QPH3/at/w5hnjzb32k5wcrcxnwcx4ckg/Dynatrace_signet_RGB_HTML.svg?auto=webp&format=pngg" alt="DT logo" width="30"> ACE Integration sample (Archived)
 
 [![Dynatrace](https://img.shields.io/badge/Dynatrace-Intelligence-purple?logo=dynatrace&logoColor=white)](https://dynatrace-wwse.github.io/codespaces-framework/dynatrace-integration/#mcp-server-integration)
 [![Mastering](https://img.shields.io/badge/Mastering-Complexity-8A2BE2?logo=dynatrace)](https://dynatrace-wwse.github.io)
